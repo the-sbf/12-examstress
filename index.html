@@ -1246,12 +1246,12 @@ function renderReflection(wrap) {
   wrap.innerHTML = `
     <div class="chip sage">Reflection</div>
     <h1 class="screen-title">One thing you're <em>taking with you.</em></h1>
-    <p class="body-text">You started this knowing something felt wrong under exam pressure. You're finishing it knowing what that something is — and with tools to work with it. Before you get your badge, write one thing.</p>
+    <p class="body-text">You started this knowing something felt wrong under exam pressure. You're finishing it knowing what that something is — and with tools to work with it. Before you finish, write one thing.</p>
     <label style="font-size:11px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink3);display:block;margin-bottom:10px">What's one thing you know now that you didn't know when you started?</label>
     <textarea class="reflection-input" id="refInput" placeholder="Write anything — one sentence is enough…" oninput="document.getElementById('refNext').disabled=this.value.trim().length<6"></textarea>
     <div class="btn-nav">
       <button class="btn-back" onclick="goTo(10)">← Back</button>
-      <button class="btn-next" id="refNext" onclick="goTo(12)" disabled>Get my badge →</button>
+      <button class="btn-next" id="refNext" onclick="goTo(12)" disabled>Finish →</button>
     </div>`;
 }
 
